@@ -1,6 +1,6 @@
 # w645
 
-A retro-style website inspired by Macintosh System 1, featuring chess and animations designed for social media.
+A retro-style website inspired by Macintosh System 1
 
 ## Demo
 - [Home](index.html)
